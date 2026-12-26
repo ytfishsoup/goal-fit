@@ -1,5 +1,7 @@
 # goal-fit
 
+[English](README.md) | 繁體中文
+
 一個 Claude Code skill：用「有沒有達成最終訴求」當判準，檢驗一個回答、方案、改動、流程或 skill 是否真的解決問題。
 
 ## 為什麼需要它

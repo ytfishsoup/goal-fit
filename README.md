@@ -1,5 +1,7 @@
 # goal-fit
 
+English | [繁體中文](README.zh-TW.md)
+
 A Claude Code skill: judge whether an answer, plan, change, process, or skill meets the user's ultimate goal.
 
 ## Why
